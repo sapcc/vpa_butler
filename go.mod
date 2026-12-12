@@ -14,7 +14,7 @@ require (
 	k8s.io/client-go v0.35.0
 	k8s.io/component-helpers v0.35.0
 	k8s.io/klog/v2 v2.130.1
-	k8s.io/utils v0.0.0-20260707023825-cf1189d6abe3
+	k8s.io/utils v0.0.0-20261209134722-0fdc4ec4e9cd
 	sigs.k8s.io/controller-runtime v0.23.0
 )
 
